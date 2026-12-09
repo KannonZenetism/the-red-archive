@@ -68,7 +68,7 @@ The two are never merged: a concept seed is a proto-orientation (broad, disposit
 | 2026-01-20 11:48 | **APGI** coined in the author's voice (Artificial Personalized General Intelligence), initially deliberated for L₁ with the AGRI alternative; settled at L₂ (SS / SM) by 2026-03-17 | GPT: "Intro for Substack Post" | Naming-stratum event |
 
 
-### Additional Message-Level Conceptual Anchors
+### Additional Conceptual Anchors from Individual Messages
 
 The following entries identify relations articulated in the original ChatGPT export, rather than dating vocabulary in isolation. Times are UTC and refer to individual messages, not merely session creation. Author-role messages containing carried formulations and collaborative responses are distinguished where relevant.
 
