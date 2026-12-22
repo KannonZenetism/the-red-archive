@@ -8,7 +8,7 @@
 **Location:** `/red-archive/the-chronological-defense.md`  
 **Status:** Confirmed  
 
-> **Current precedence record:** *Precedence Documentation v2* [insert v2 Zenodo DOI / link]. This entry is one view within that broader record.
+> **Current precedence record:** *Precedence Documentation v2* [Zenodo record](https://doi.org/10.5281/zenodo.17666940). This entry is one view within that broader record.
 
 > **Language note (Value Neutrality):**  
 > This record uses Zenetist diction. Legacy binaries like "true / false" are referenced only as historical labels and are translated where possible to **veracious / spurious**, **coherent / incoherent**. Directional terms use **acclivous / declivous** rather than "up/down," **centropic / entropic** rather than "ascend/descend."
