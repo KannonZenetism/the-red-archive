@@ -21,7 +21,7 @@ This analysis demonstrates applied symbolic hermeneutics methodology later forma
 
 **Methodological Continuity:**
 
-This approach is consistent with 2014 Christian Symbolism paper's framework: *"What if the Bible was largely a work of symbology, of psychological expression as an exploration of consciousness?"* Here, the same symbolic/allegorical lens is applied to contemporary media, demonstrating 10-year consistency in interpretive methodology (2014 academic papers → 2024 pop culture analysis → 2025 Zenetism formalization).
+This approach is consistent with the framework of the 2014 paper [`art-symbolism-and-architecture-of-early-christianity.md`](../proto%E2%80%91zenetist-archive/art-symbolism-and-architecture-of-early-christianity.md): *"What if the Bible were largely a work of symbology — of psychological expression, an exploration of consciousness, just waiting to be explored?"* Here, the same symbolic/allegorical lens is applied to contemporary media, demonstrating 10-year consistency in interpretive methodology (2014 academic papers → 2024 pop culture analysis → 2025 Zenetism formalization).
 
 ---
 
