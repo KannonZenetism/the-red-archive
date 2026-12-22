@@ -845,7 +845,7 @@ Timelines constructed from:
 
 Statistical assessments based on:
 
-- Baseline event rates in relevant intellectual domains (derived from publication frequency analysis)
+- Baseline event rates in relevant intellectual domains (calculated from publication frequency analysis)
 - Temporal clustering analysis (Poisson distribution modeling)
 - Domain overlap assessment (Bayesian probability given prior evidence)
 
