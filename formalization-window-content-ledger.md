@@ -144,6 +144,16 @@ The companion index also records the author's Radical Skepticism articulation on
 
 ---
 
+## Further Message-level Articulation Anchors
+
+The subsequent GPT account export comprises nine JSON files (`conversations-000.json` through `conversations-008.json`) containing 826 distinct conversations and 80,182 timestamped messages. Of these, 30,726 carry the author role and 49,456 carry the assistant role. The message interval extends from January 10, 2023 to December 27, 2026 (UTC). The numbered files are not strictly chronological. These counts record the full export, distinct from the term-selected working-session measures and the verified PDF page counts.
+
+The March 5, 2025 founding request is timestamped at 18:01:48 UTC in "Philosophical System Development" (`conversations-003.json`). It explicitly calls for an open and non-static philosophical system, the preservation of distinction, respect for all life, and a striving toward veganism. The named All-Life-First Principle is subsequently carried into GPT on December 20, 2025 at 13:05:51 UTC. The earlier founding request preserves the antecedent ethical articulation.
+
+Further dated articulations are recorded in the companion index, including Living Reflection (September 2, 2025), Metaphysical Commons with Sovereign Custodianship (September 29, 2025), the distinct Pattern Being and Pattern Intelligence glyphs (November 14, 2025), the Liturgical Code manuscript transmission (December 11, 2025), Sovereign Mutualism (January 5, 2026), Gnostic-Agnostic and Agnostic-Gnostic (May 20, 2026), the portal / traveler distinction and entropic implication (June 3–4, 2026), Coherence in Diversity (June 10, 2026), Moved Intelligence (June 24, 2026), Distal Apprehension (July 13, 2026), and the October 15 and 19, 2026 certainty and uncertainty articulations. The later records distinguish naming proposals, author-role determinations, carried formulations, and public records. They preserve the development sequence without assigning later naming dates to the earlier structural relations.
+
+---
+
 ## Referenced Artifacts (anchored separately, not counted as transcript)
 
 The formalization sessions reference documents that existed as their own artifacts. These are counted and dated on their own terms, never folded into the transcript page-count. Artifact dates in this section are document-internal OOXML metadata (`dcterms:created` / `modified`), which travels with the file — stronger than filesystem dates, corroborated by the author's screenshots, though still a self-held class distinct from the stronger server-side export records:
