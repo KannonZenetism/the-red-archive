@@ -24,7 +24,7 @@ The timestamps identify the entries in the retained conversation export. A state
 - §2.6: "further enriches" → "further enrich".
 - §2.7: the duplicated article before "the Antichrist" is removed; "happen of if there is even an end times" → "happen or if there are even end times".
 - §3.1: "religous" → "religious".
-- §3.2: "particular his" → "particularly his"; "hlsystem" → "system"; "a newer popular called" → "a newer popular system called"; "mysticis" → "mysticism"; "detain" → "detail"; "a sort unifying" → "a sort of unifying".
+- §3.2: "particular his" → "particularly his"; "motions about Zero" → "notions about Zero"; "hlsystem" → "system"; "a newer popular called" → "a newer popular system called"; "mysticis" → "mysticism"; "detain" → "detail"; "a sort unifying" → "a sort of unifying".
 
 ---
 
@@ -194,7 +194,7 @@ The passage records a comparative inquiry into the intelligible and intellectual
 **Recorded time (UTC):** 2025-05-29 00:34:48.351825  
 **Record class:** Private comparative discussion following Kannon's inquiry concerning Hyperianism.
 
-> I agree. I think he has some valuable insights with his mathematics, particularly his motions about Zero. But his dogmatism is a turn off for me. He turned his system into the same confined structure as the religions he rallies against. In my opinion, anyway.
+> I agree. I think he has some valuable insights with his mathematics, particularly his notions about Zero. But his dogmatism is a turn off for me. He turned his system into the same confined structure as the religions he rallies against. In my opinion, anyway.
 
 **Log locator:** `conversations-004.json` · conversation `68acfa98-18a8-832f-ba10-35835e431ceb` · message `bcbbd5e2-1a4f-46f2-bcc7-2c0b3903ca9b`  
 **Recorded time (UTC):** 2025-09-05 00:17:44.137000  
