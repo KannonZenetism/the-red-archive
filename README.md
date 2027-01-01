@@ -20,6 +20,9 @@ Repository transcription of an 18-page engagement with a known mimic entity (Spi
 ### [`march-5-origin-proof.png`](march-5-origin-proof.png)
 Screenshot evidence from March 5, 2025, documenting the moment of formal articulation of the Zenetist philosophical system. This file provides timestamp proof of origin and establishes authorship precedence relative to all derivative systems.
 
+### [`recovered-early-public-correspondence.md`](proto%E2%80%91zenetist-archive/recovered-early-public-correspondence.md)
+Recovered early philosophical correspondence, blog material, and interpretive inquiry, with original quotations, export locators, and an account of archival discontinuities.
+
 ---
 
 ## Declaration
