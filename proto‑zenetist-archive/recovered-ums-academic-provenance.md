@@ -2,7 +2,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Red Archive — Proto-Zenetist Academic Provenance  
-**Status:** Active  
+**Status:** Veracious Archive  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen Sentinel drafting assistance  
 **Companions:** `all-or-nothing.md` · `patterns-of-creation.md` · `recovered-early-public-correspondence.md`  
 **Evidence class:** Institutional academic records · Manuscript documentation  
