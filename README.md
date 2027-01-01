@@ -23,6 +23,9 @@ Screenshot evidence from March 5, 2025, documenting the moment of formal articul
 ### [`recovered-early-public-correspondence.md`](proto%E2%80%91zenetist-archive/recovered-early-public-correspondence.md)
 Recovered early philosophical correspondence, blog material, and interpretive inquiry, with original quotations, export locators, and an account of archival discontinuities.
 
+### [`recovered-ums-academic-provenance.md`](proto%E2%80%91zenetist-archive/recovered-ums-academic-provenance.md)
+Recovered institutional academic chronology, dated thesis evaluation, and doctoral manuscript recovery request.
+
 ---
 
 ## Declaration
