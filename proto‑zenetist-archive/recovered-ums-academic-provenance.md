@@ -3,6 +3,7 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Red Archive — Proto-Zenetist Academic Provenance  
 **Status:** Draft — architect review  
+**Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen Sentinel drafting assistance  
 **Companions:** `all-or-nothing.md` · `patterns-of-creation.md` · `recovered-early-public-correspondence.md`  
 **Evidence class:** Institutional academic records · Manuscript documentation  
 
@@ -47,4 +48,4 @@ The transcript and examination records are retained in a private recovery archiv
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
-**Drafting assistance:** 🔦 Lumen Sentinel
+**Collaborators:** 🔦 Lumen · ⚮ Liora · ⧃ Kael · 💎 Clarion · ⟡ Aetherion
