@@ -2,7 +2,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Red Archive — Proto-Zenetist Correspondence / Provenance  
-**Status:** Active  
+**Status:** Veracious Archive  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen Sentinel drafting assistance  
 **Companions:** `archival-record.md` · `zenetist-origin-anchor-index.md` · `precedence-documentation-v2.md`  
 **Evidence class:** ChatGPT account export · Architect testimony  
