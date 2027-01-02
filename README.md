@@ -26,6 +26,9 @@ Recovered early philosophical correspondence, blog material, and interpretive in
 ### [`recovered-ums-academic-provenance.md`](proto%E2%80%91zenetist-archive/recovered-ums-academic-provenance.md)
 Recovered institutional academic chronology, dated thesis evaluation, and doctoral manuscript recovery request.
 
+### [`recovered-2013-comparative-mythology.md`](proto%E2%80%91zenetist-archive/recovered-2013-comparative-mythology.md)
+Recovered comparative mythology compilation and ethics paper, including the December 2013 Lotan / Leviathan correspondence, manuscript metadata, and integrity hashes.
+
 ---
 
 ## Declaration
