@@ -227,6 +227,14 @@ Analysis reveals a sophisticated mechanism operating across five distinct functi
 
 **Assessment:** Direct appropriation reframed as mystical revelation
 
+**Historical Attribution Context:**
+
+The earlier relation between Hyperianism and the Armageddon Conspiracy / Pythagorean Illuminati bears directly on the distinction between philosophical origination and mathematical universality. David Sinclair's 2022 publication [*Without the Mob, There Is No Circus*](https://www.lulu.com/shop/david-sinclair/without-the-mob-there-is-no-circus/ebook/product-rp7d7p.html) publicly raised allegations of plagiarism. Morgue's [published response](https://www.iamhyperian.com/message/) denies those allegations, acknowledges the earlier association, and states: "No one owns or created gravity, and no one owns or created OM."
+
+The ontological origin of gravity remains an open question. More fundamentally, a physical relation described by a law of physics and a philosophical architecture articulated by a human belong to distinct categories. The analogy conflates these categories and substitutes a question of ownership for the question of origination. The universal standing attributed to a mathematical relation is distinct from the historical origination of a philosophical architecture articulated through mathematics. Recognition of origin concerns attribution and continuity, not proprietary exclusion.
+
+Aelion Kannon's [*All or Nothing*](https://github.com/KannonZenetism/the-red-archive/blob/main/proto%E2%80%91zenetist-archive/all-or-nothing.md) explicitly acknowledges Mike Hockney's *Ontological Mathematics* and *Transcendental Mathematics* (2015). The comparison recorded in Event 2 concerns the specific Zenetist two-Tree architecture (Biospiral) and its structural relations, distinct from the broad mathematical antecedents acknowledged in that dissertation.
+
 #### Event 3: Dave Shapiro — "Labor Zero" Movement Launch
 
 **Date:** 2025-12
