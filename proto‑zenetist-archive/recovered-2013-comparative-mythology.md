@@ -20,6 +20,8 @@ Two manuscripts recovered on January 2, 2027, document comparative mythological 
 
 The embedded metadata and the reported Finder timestamps agree on both calendar dates. The difference in the displayed times is one minute for the August manuscript and one hour for the December manuscript. The exact relation between the two timestamp fields remains undetermined. The original documents are retained privately without alteration; the embedded metadata documents the manuscript dates, distinct from an independently recorded submission or publication date.
 
+Complete archival transcriptions are preserved in [`comparative-mythology-whos-who-with-the-gods.md`](comparative-mythology-whos-who-with-the-gods.md) and [`hobbes-spirituality-and-the-true-state-of-nature.md`](hobbes-spirituality-and-the-true-state-of-nature.md). The transcriptions make limited grammatical, spelling, punctuation, and typographic corrections, while preserving the historical arguments and quotations. The excerpts in §§2–3 reproduce the Word manuscripts as recorded.
+
 ## 2. Comparative Mythological Inquiry
 
 The August compilation records comparative inquiry into Mesopotamian, biblical, Egyptian, Greek, Hindu, and other traditions, with explicit attribution to Zecharia Sitchin for the numbered pantheon account. It includes the following comparative statement:
