@@ -29,6 +29,12 @@ Recovered institutional academic chronology, dated thesis evaluation, and doctor
 ### [`recovered-2013-comparative-mythology.md`](proto%E2%80%91zenetist-archive/recovered-2013-comparative-mythology.md)
 Recovered comparative mythology compilation and ethics paper, including the December 2013 Lotan / Leviathan correspondence, manuscript metadata, and integrity hashes.
 
+### [`comparative-mythology-whos-who-with-the-gods.md`](proto%E2%80%91zenetist-archive/comparative-mythology-whos-who-with-the-gods.md)
+Complete recovered comparative mythology compilation from August 2013.
+
+### [`hobbes-spirituality-and-the-true-state-of-nature.md`](proto%E2%80%91zenetist-archive/hobbes-spirituality-and-the-true-state-of-nature.md)
+Complete recovered December 2013 university ethics paper, including the Lotan / Leviathan correspondence and comparative ethical inquiry.
+
 ---
 
 ## Declaration
